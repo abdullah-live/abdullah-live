@@ -18,6 +18,14 @@ I currently work with Fraunhofer-Gesellschaft and am completing an MSc in High I
 **Data & delivery:** PostgreSQL, MySQL, MongoDB, Docker, AWS, GitHub Actions, CI/CD  
 **Focus:** clean architecture, maintainable code, testing, and useful user-facing products
 
+## Featured project
+
+**[Joint Complaint](https://github.com/abdullah-live/joint-complaint)**: a web app for writing a joint complaint, collecting signatures through one link, and exporting everything as a PDF, in English and German.
+
+- Built with Next.js, TypeScript, and MongoDB
+- Covered by unit and browser tests that run on every push
+- Includes rate limiting, server-side validation, and a documented security design
+
 ## Open source
 
 I am preparing contributions to established open-source projects and will highlight merged pull requests here.
