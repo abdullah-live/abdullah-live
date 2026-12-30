@@ -18,13 +18,19 @@ I currently work with Fraunhofer-Gesellschaft and am completing an MSc in High I
 **Data & delivery:** PostgreSQL, MySQL, MongoDB, Docker, AWS, GitHub Actions, CI/CD  
 **Focus:** clean architecture, maintainable code, testing, and useful user-facing products
 
-## Featured project
+## Featured projects
 
 **[Joint Complaint](https://github.com/abdullah-live/joint-complaint)**: a web app for writing a joint complaint, collecting signatures through one link, and exporting everything as a PDF, in English and German.
 
 - Built with Next.js, TypeScript, and MongoDB
 - Covered by unit and browser tests that run on every push
 - Includes rate limiting, server-side validation, and a documented security design
+
+**[URL Shortener](https://github.com/abdullah-live/url-shortener)**: a URL shortener with fast cached redirects and click statistics, built to practise system design.
+
+- Built with Angular, NestJS, PostgreSQL, Redis, and Docker
+- Handled 700 redirects per second for 10 minutes on a laptop, with 95% within 5 ms
+- Load tested with failing parts: redirects keep working when Redis stops
 
 ## Open source
 
